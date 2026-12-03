@@ -97,7 +97,7 @@ def start_mock_llm(mode: str):
             body = json.dumps(
                 {
                     "id": call_id,
-                    "model": req.get("model", "anthropic/claude-haiku-4.5"),
+                    "model": req.get("model", "anthropic/claude-haiku-5.5"),
                     "content": [{"type": "text", "text": raw}],
                     "stop_reason": "end_turn",
                     "usage": {"input_tokens": 12, "output_tokens": 8},
